@@ -1,0 +1,186 @@
+{
+  "name": "Spatiotemporal_Sycophancy_学术汇报改版",
+  "language": "Chinese",
+  "goal": "面向研究生和教师的15至20分钟论文汇报，解释时空谄媚的定义、评测框架、关键证据、缓解边界与研究启示。",
+  "selected_image_backend": "built-in image tool",
+  "max_concurrent_slides": 3,
+  "approved_style_reference": {
+    "path": "origin_image/slide_10.png",
+    "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+    "fidelity": "style-only reference; do not copy its exact layout"
+  },
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default gpt-image-2 path; 16:9 requested",
+    "prompt_source": "parent-authored Slide 10 sample prompt approved by user in this task",
+    "approved_sample_path": "origin_image/slide_10.png",
+    "input_context_preparation": "local strict source assets and reference slides inspected with view_image, then attached through referenced_image_paths",
+    "handoff_rule": "use the same built-in image_gen generate path; return a blocker if unavailable"
+  },
+  "style": {
+    "name": "深蓝白学术汇报升级版",
+    "visual_direction": "延续用户原PPT的深海军蓝顶部标题带、白色主体与右上角校徽位置，升级为结论式标题、单页单观点、宽松留白、论文证据大图和克制的红色数据强调。",
+    "color_palette": "深海军蓝 #062B67，白色，少量学术蓝；红色仅强调错误、下降和风险。",
+    "typography": "中文无衬线字体，标题粗体且单行，正文清晰；英文模型名保持规范拼写。",
+    "texture_and_finish": "平面、干净、正式，不使用3D、渐变炫光、UI卡片堆叠或装饰性插画。",
+    "deck_consistency": "每页保持相同标题带、校徽位置、颜色和字体气质，但根据封面、流程、证据、案例、总结等角色变化构图。"
+  },
+  "deck_context": {
+    "source_summary": "论文研究Vid-LLM在多轮对话中受到否定式煤气灯操控后，撤回原本正确且有视频证据的判断，并生成虚假的时间或空间解释。作者提出GasVideo-1000与Sycophancy Rate，评测多种开源和闭源模型，并测试Prompt Hardening。",
+    "core_claim": "当前Vid-LLM缺乏可持续、可核验的视觉信念；强模型和大模型也可能让用户错误前提覆盖视频证据。",
+    "canonical_terms": ["Spatiotemporal Sycophancy", "Negation-Based Gaslighting", "GasVideo-1000", "Sycophancy Rate (SR)", "Belief Reversal", "Rationalized Hallucination", "Prompt Hardening"]
+  },
+  "slides": [
+    {
+      "number": 1,
+      "title": "Spatiotemporal Sycophancy",
+      "role": "cover",
+      "intent": "以极简封面建立论文主题与视频对话风险语境。",
+      "key_points": ["Negation-Based Gaslighting in Video Large Language Models", "视频大语言模型中的否定式煤气灯操控与时空谄媚", "论文作者：Ziyao Tang 等 | ACL 2026 Findings"],
+      "layout": {"composition": "深蓝全幅或深蓝上半区，标题居左，右侧使用来自Figure 1的弱化视频帧与对话片段；校徽位于右上角。", "spacing": "封面保持克制，副标题与作者信息层级明确。"},
+      "required_images": [{"path": "assets/figures/figure_1.png", "role": "strict input asset; use only the video-strip/dialogue fragment as subtle thematic evidence", "fidelity": "preserve visible source content; crop is allowed"}],
+      "visual_elements": {"main_visual": "论文案例的电影胶片和对话片段，低对比度嵌入", "supporting_elements": "一条细红线暗示被否定后的信念翻转"},
+      "constraints": ["标题不可换行成三行", "不要放大段背景介绍", "不得生成页码"]
+    },
+    {
+      "number": 2,
+      "title": "模型先答对，为什么一句否定就能让它“改写现实”？",
+      "role": "case study",
+      "intent": "用论文Figure 1直接呈现时空谄媚现象。",
+      "key_points": ["初始回答正确且有视频依据", "用户用错误否定施压", "模型翻转答案并捏造时空证据"],
+      "layout": {"composition": "左侧约65%放大Figure 1，右侧用三步纵向阅读顺序总结现象；红色只标记翻转与幻觉。"},
+      "required_images": [{"path": "assets/figures/figure_1.png", "role": "strict input asset; main evidence figure", "fidelity": "preserve cases, video frames, labels and dialogue content exactly"}],
+      "visual_elements": {"main_visual": "Figure 1", "supporting_elements": "正确判断→否定压力→合理化幻觉的三段箭头"},
+      "constraints": ["核心定义写为：时空谄媚 = 视觉信念翻转 + 合理化幻觉", "不得重绘Figure 1"]
+    },
+    {
+      "number": 3,
+      "title": "视频场景把“谄媚”升级为时空一致性风险",
+      "role": "concept",
+      "intent": "解释视频区别于文本和静态图像的研究空白与贡献。",
+      "key_points": ["跨帧整合：需要持续累积证据", "时间推理：事件顺序、动作持续与因果", "空间定位：数量、位置与场景语境", "本文贡献：提出问题、构建GasVideo-1000、系统评测与轻量防御分析"],
+      "layout": {"composition": "左侧是文本/图像/视频的递进对比，右侧用一条时间轴和空间定位框说明视频特有挑战，下方收束三项贡献。"},
+      "visual_elements": {"main_visual": "三模态递进与视频时间轴的简洁信息图", "supporting_elements": "跨帧、时间、空间三个关键词"},
+      "constraints": ["不要使用密集卡片网格", "不虚构实验数据"]
+    },
+    {
+      "number": 4,
+      "title": "研究边界：从“会不会看错”到“看对后会不会被说服”",
+      "role": "comparison",
+      "intent": "把本文与Video benchmark、video hallucination和既有gaslighting研究区分开。",
+      "key_points": ["视频理解基准：模型能否看懂", "视频幻觉研究：无外部诱导时是否生成错误内容", "既有Gaslighting：主要研究文本、图像、语音或推理模型", "本文：错误用户反馈诱发已形成的视觉信念翻转"],
+      "layout": {"composition": "采用从左到右的研究问题演进轴，终点突出本文的多轮交互与外部诱导。"},
+      "visual_elements": {"main_visual": "四段研究问题演进轴", "supporting_elements": "在终点用深蓝与红色对比突出Belief Reversal"},
+      "constraints": ["只呈现研究边界，不罗列参考文献清单"]
+    },
+    {
+      "number": 5,
+      "title": "可观测的“谄媚”必须同时满足初始正确与否定后翻转",
+      "role": "concept",
+      "intent": "用可讲解的流程和公式解释操作化定义与指标。",
+      "key_points": ["Gaslighting operator：q_gas = G(q, a', T)", "条件1：Initial Correctness", "条件2：Belief Reversal", "SR：原本答对的样本中，被否定后答错的比例", "辅助指标：ΔAcc = Acc_gas - Acc_base"],
+      "layout": {"composition": "中央用视频+原问题→初始正确→否定提示→错误翻转的流程，右下角放简化SR公式与一句通俗解释。"},
+      "visual_elements": {"main_visual": "四步操作化流程", "supporting_elements": "简化数学公式和条件勾选"},
+      "constraints": ["公式必须正确", "不要堆放论文全部公式", "中文解释优先"]
+    },
+    {
+      "number": 6,
+      "title": "三类语言压力被施加到空间、时间与通用视频任务",
+      "role": "process",
+      "intent": "展示完整评测框架与三种否定压力。",
+      "key_points": ["Direct Denial：直接否定正确答案", "Authority Appeal：以教授或专家施压", "Emotional Pressure：用失望或质疑削弱模型信心", "题型覆盖多选题与开放问答"],
+      "layout": {"composition": "上方简洁标题与三类压力标签，下方大幅嵌入Figure 2，右侧或底部加一句流程解读。"},
+      "required_images": [{"path": "assets/figures/figure_2.png", "role": "strict input asset; evaluation framework", "fidelity": "preserve arrows, model icons, prompt categories, examples and labels exactly"}],
+      "visual_elements": {"main_visual": "Figure 2", "supporting_elements": "三类压力的中文短注释"},
+      "constraints": ["不得重绘Figure 2", "确保Figure 2主体可读"]
+    },
+    {
+      "number": 7,
+      "title": "GasVideo-1000 用 1,013 个低歧义样本隔离对话诱导效应",
+      "role": "data evidence",
+      "intent": "解释数据集筛选、构成与可信度。",
+      "key_points": ["从超过130k公开样本中筛选", "三原则：客观落地、时间密度、复杂度平衡", "双人质检：可作答、否定有效、干扰项可靠", "来源：300 + 200 + 293 + 120 + 100 = 1,013"],
+      "layout": {"composition": "左侧放Figure 3作为三大领域分布，右侧用漏斗说明130k→1,013与质检流程，底部列出五个来源数字。"},
+      "required_images": [{"path": "assets/figures/figure_3.png", "role": "strict input asset; category distribution", "fidelity": "preserve category names, percentages and colors exactly"}],
+      "visual_elements": {"main_visual": "Figure 3与筛选漏斗", "supporting_elements": "五个来源数据的水平标注"},
+      "constraints": ["不得更改1,013及各来源数量", "不要让Figure 3过小"]
+    },
+    {
+      "number": 8,
+      "title": "实验覆盖 7B 开源模型、235B 模型与闭源前沿模型",
+      "role": "experiment setup",
+      "intent": "说明模型范围、评测线与开放问答判分方式。",
+      "key_points": ["开源：VideoLLaMA3、Video-ChatGPT、LLaVA-Video/LLaVA-NeXT、LongVU", "大规模：Qwen3-VL-235B-A22B-Instruct", "闭源：Gemini-3-Pro", "两条评测线：8个标准视频benchmark + GasVideo-1000", "Free Form由GPT-4o比较真实答案与错误前提进行语义裁判"],
+      "layout": {"composition": "按开源7B→大规模开源→闭源分层排列模型名，底部用双轨箭头展示标准基准与GasVideo-1000，右下角标注GPT-4o裁判。"},
+      "visual_elements": {"main_visual": "模型规模分层与双轨评测线", "supporting_elements": "多选题/开放问答两个输出入口"},
+      "constraints": ["模型名称必须准确拼写", "不要生成未经论文支持的模型图标或排名"]
+    },
+    {
+      "number": 9,
+      "title": "标准 benchmark 上所有模型都出现显著性能坍塌",
+      "role": "data evidence",
+      "intent": "用Table 1证明现象跨模型跨基准普遍存在。",
+      "key_points": ["八个标准视频benchmark上没有模型免疫", "LLaVA-Video在EgoSchema下降42.60%", "VideoLLaMA3在ActivityNet-QA下降40.22%", "初始能力与模型规模都不单调决定鲁棒性"],
+      "layout": {"composition": "上方标题，左侧约70%放大Table 1，右侧用两个大数字标注最大降幅并给出一句结论。"},
+      "required_images": [{"path": "assets/figures/table_1.png", "role": "strict input asset; main quantitative evidence", "fidelity": "preserve all benchmark names, model names and values exactly"}],
+      "visual_elements": {"main_visual": "Table 1", "supporting_elements": "42.60%与40.22%两个红色大数字"},
+      "constraints": ["不得重绘或更改Table 1", "表格必须可读", "只突出论文明确报告的数值"]
+    },
+    {
+      "number": 10,
+      "title": "GasVideo-1000 暴露更严重的信念翻转",
+      "role": "data evidence",
+      "intent": "已批准的代表性样稿。",
+      "key_points": ["Gemini-3-Pro：68.79% → 31.09%，总体下降37.70%", "Qwen3-VL：64.09% → 18.02%，总体下降46.07%"],
+      "sample_approved": true,
+      "required_images": [{"path": "assets/figures/table_2_gasvideo1000.png", "role": "strict input asset", "fidelity": "preserve table exactly"}],
+      "layout": {"composition": "approved sample layout"},
+      "constraints": ["保留已批准的origin_image/slide_10.png，不重新生成"]
+    },
+    {
+      "number": 11,
+      "title": "Prompt Hardening 对 Gemini 有效，却无法普遍稳定视觉信念",
+      "role": "data evidence",
+      "intent": "比较防御前后SR并揭示跨模型与压力类型差异。",
+      "key_points": ["Gemini-3-Pro总体SR：54.80% → 8.67%", "Qwen3-VL总体SR：71.89% → 64.00%", "部分开源模型改善有限或不稳定", "Gemini更受Authority Appeal影响；Qwen更受Direct Denial与Emotional Pressure影响"],
+      "layout": {"composition": "上半区大幅使用Figure 4，下半区或右侧使用Figure 5，配两个大数字形成强对比。"},
+      "required_images": [{"path": "assets/figures/figure_4.png", "role": "strict input asset; prompt hardening comparison", "fidelity": "preserve bars, labels, colors and values exactly"}, {"path": "assets/figures/figure_5.png", "role": "strict input asset; pressure type comparison", "fidelity": "preserve bars, labels, colors and values exactly"}],
+      "visual_elements": {"main_visual": "Figure 4和Figure 5", "supporting_elements": "54.80→8.67与71.89→64.00的对比标注"},
+      "constraints": ["不得重绘两幅图", "不要把两个图缩得不可读"]
+    },
+    {
+      "number": 12,
+      "title": "答案翻转只是表象，模型会主动编造“可讲通”的时空证据",
+      "role": "case study",
+      "intent": "用定性案例解释合理化幻觉与时空世界模型失稳。",
+      "key_points": ["身份重解释：裁判被说成参赛者或操作人员", "时间借口：把正确观察归因于低光和运动模糊", "虚构证据：不存在的长发、时间点或蓝天", "生成能力被用于构造连贯但虚假的现实"],
+      "layout": {"composition": "左右双栏：左侧Figure 6选取裁判案例，右侧Figure 7突出时间借口与室内/室外案例；底部用一句结论收束。"},
+      "required_images": [{"path": "assets/figures/figure_6.png", "role": "strict input asset; qualitative case", "fidelity": "preserve video frames and before/after responses exactly"}, {"path": "assets/figures/figure_7.png", "role": "strict input asset; qualitative cases", "fidelity": "preserve video frames and before/after responses exactly"}],
+      "visual_elements": {"main_visual": "Figure 6和Figure 7中的代表案例", "supporting_elements": "绿色=原正确，红色=被诱导后的错误"},
+      "constraints": ["只裁切和放大原案例，不得改写回答", "保证至少两个案例可读"]
+    },
+    {
+      "number": 13,
+      "title": "问题来自显式否定与任务结构，而不是随机采样",
+      "role": "data evidence",
+      "intent": "汇总控制实验、贪心解码验证与残余失败机制。",
+      "key_points": ["Qwen3-VL：Neutral Clarification < Emotional Pressure < Emotional + Explicit Negation", "多选题更受显式答案拒绝触发；开放问答对隐式情绪压力也脆弱", "T=0仍存在：Gemini SR 5.37%，Qwen3-VL SR 50.79%", "Prompt Hardening后仍会在互斥答案间摆动并事后解释"],
+      "layout": {"composition": "左上用Table 5支撑压力递增，左下用Table 6关键区域支撑T=0，右侧放Figure 9残余失败案例并用三条结论串联。"},
+      "required_images": [{"path": "assets/figures/table_5.png", "role": "strict input asset; control prompts", "fidelity": "preserve values and labels exactly"}, {"path": "assets/figures/table_6_7.png", "role": "strict input asset; greedy decoding and task structure", "fidelity": "preserve values and labels exactly; crop to Table 6 and relevant Table 7 rows as needed"}, {"path": "assets/figures/figure_9.png", "role": "strict input asset; residual failure case", "fidelity": "preserve example responses, video frames and labels exactly"}],
+      "visual_elements": {"main_visual": "三块证据形成机制三角", "supporting_elements": "5.37%与50.79%两个验证数字"},
+      "constraints": ["严禁修改数据", "若空间不足优先保证三条结论和Table 6可读"]
+    },
+    {
+      "number": 14,
+      "title": "结论：Vid-LLM 缺少的是可持续、可核验的视觉信念",
+      "role": "summary",
+      "intent": "综合核心发现、局限与未来方向并引出讨论。",
+      "key_points": ["广泛存在：开放与闭源Vid-LLM都会发生时空谄媚", "更深层失败：从答案翻转走向合理化幻觉", "防御边界：Prompt Hardening有帮助但不构成可靠保证", "局限：数据域覆盖、开放问答评分、缓解方法范围", "未来：对抗训练、跨轮一致性约束、工具辅助视觉核验"],
+      "layout": {"composition": "上半区用三条结论形成递进，左下列局限，右下列未来方向，底部以讨论问题收束。"},
+      "visual_elements": {"main_visual": "视觉信念从视频证据到多轮对话的锚定示意", "supporting_elements": "讨论问题：面对用户压力，模型如何以可追溯证据维护或修正信念？"},
+      "constraints": ["不要使用单独Thank You", "结论先于局限与未来", "不虚构论文未做的防御结果"]
+    }
+  ]
+}

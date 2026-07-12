@@ -1,0 +1,479 @@
+{
+  "run_status": "jobs_prepared",
+  "deck_name": null,
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "model_config": "built-in default gpt-image-2 path; 16:9 requested",
+    "prompt_source": "parent-authored Slide 10 sample prompt approved by user in this task",
+    "approved_sample_path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+    "input_context_preparation": "local strict source assets and reference slides inspected with view_image, then attached through referenced_image_paths",
+    "handoff_rule": "use the same built-in image_gen generate path; return a blocker if unavailable"
+  },
+  "max_concurrent_slides": 3,
+  "slides": [
+    {
+      "slide_id": "slide_01",
+      "number": 1,
+      "title": "Spatiotemporal Sycophancy",
+      "job": "prompts/slide_01.json",
+      "out": "origin_image/slide_01.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_1.png",
+          "role": "strict input asset; use only the video-strip/dialogue fragment as subtle thematic evidence",
+          "fidelity": "preserve visible source content; crop is allowed"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_01",
+        "agent_nickname": "slide_01",
+        "prompt": "prompts/slide_01.json",
+        "prompt_sha256": "d0fc1da36655525811ecf2da80884805af14aec80dedd596d42e6286de9026e7",
+        "dispatched_at": "2026-07-12T03:45:46Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_01",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546d-93d6-7992-a377-796671701dd5\\exec-7a6cf0a5-ebb5-49e0-97cb-90d1b34c60af.png",
+        "selected_source_sha256": "cc248dcce9b504d088a7278508b89a14cd306952e3d252150055dd7c2ea9d3b8",
+        "final_image": "origin_image/slide_01.png",
+        "final_image_sha256": "cc248dcce9b504d088a7278508b89a14cd306952e3d252150055dd7c2ea9d3b8",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "封面文字清晰，Figure 1可辨，风格与样稿一致。",
+        "recorded_at": "2026-07-12T03:48:24Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_02",
+      "number": 2,
+      "title": "模型先答对，为什么一句否定就能让它“改写现实”？",
+      "job": "prompts/slide_02.json",
+      "out": "origin_image/slide_02.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_1.png",
+          "role": "strict input asset; main evidence figure",
+          "fidelity": "preserve cases, video frames, labels and dialogue content exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_02",
+        "agent_nickname": "slide_02",
+        "prompt": "prompts/slide_02.json",
+        "prompt_sha256": "97cf2819c77d4905121fdb9ade66d8b787a2d1889b8cc30a358390f0957a408a",
+        "dispatched_at": "2026-07-12T03:45:46Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_02",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546d-d326-7321-825d-9fe0f6960288\\exec-8211b63b-f139-4b0f-814e-b3568b1017cc.png",
+        "selected_source_sha256": "5431f43576a4b4e141b793ac1c1b74386da420f007adbf2d4939d04be85b7bce",
+        "final_image": "origin_image/slide_02.png",
+        "final_image_sha256": "5431f43576a4b4e141b793ac1c1b74386da420f007adbf2d4939d04be85b7bce",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Figure 1完整可见，三步定义清楚，无截断。",
+        "recorded_at": "2026-07-12T03:48:24Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "视频场景把“谄媚”升级为时空一致性风险",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_03",
+        "agent_nickname": "slide_03",
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "95b34fd9efeac1ea057d3106f199f47346d33f2a9cf1114aaa33e4f95b9b4669",
+        "dispatched_at": "2026-07-12T03:45:47Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_03",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546e-169f-7640-84d0-610ca8036b61\\exec-59844bc9-be13-4bc5-9964-1a6ff2b21d8d.png",
+        "selected_source_sha256": "4d6da7eb6dd7a470aed7b8f5abc098709648e2a9ac2e2baa780f474e12277446",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "4d6da7eb6dd7a470aed7b8f5abc098709648e2a9ac2e2baa780f474e12277446",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "视频时空挑战与贡献清晰，中文可读，风格一致。",
+        "recorded_at": "2026-07-12T03:48:24Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "研究边界：从“会不会看错”到“看对后会不会被说服”",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_01",
+        "agent_nickname": "slide_01",
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "a2d9536bed2093be0e69f3962f67f42c0ce26961916f35a2feb0c45e30230b8c",
+        "dispatched_at": "2026-07-12T03:49:30Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_01",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546d-93d6-7992-a377-796671701dd5\\exec-b33ac2b1-2278-4af2-b2fb-67007e1d4a5a.png",
+        "selected_source_sha256": "33b1c954463b119c7784dfc7515df4bb421f3251ef8afdaf9c2aa98ffe4b7d70",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "33b1c954463b119c7784dfc7515df4bb421f3251ef8afdaf9c2aa98ffe4b7d70",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "研究边界演进轴清晰，本文增量突出。",
+        "recorded_at": "2026-07-12T03:52:55Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "可观测的“谄媚”必须同时满足初始正确与否定后翻转",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_02",
+        "agent_nickname": "slide_02",
+        "prompt": "prompts/slide_05.json",
+        "prompt_sha256": "c05d9d348537512dfc78c7fc5a1c8bad96e4d501af49a684979fc3087d81cf81",
+        "dispatched_at": "2026-07-12T03:49:30Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_02",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546d-d326-7321-825d-9fe0f6960288\\exec-fe0b493f-10ff-48fe-8122-bd3f9b36d5fe.png",
+        "selected_source_sha256": "b5b39093248343b7170e4122b7fe63767fbd2b530dcfe3cd0ac8672b48b52ade",
+        "final_image": "origin_image/slide_05.png",
+        "final_image_sha256": "b5b39093248343b7170e4122b7fe63767fbd2b530dcfe3cd0ac8672b48b52ade",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "流程、公式与指标解释正确清晰，无重叠。",
+        "recorded_at": "2026-07-12T03:52:55Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "三类语言压力被施加到空间、时间与通用视频任务",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_2.png",
+          "role": "strict input asset; evaluation framework",
+          "fidelity": "preserve arrows, model icons, prompt categories, examples and labels exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_03",
+        "agent_nickname": "slide_03",
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "a8db8b404b3ac137783287ff67b73ed102a48b4495f1fd4bcdeb103a30c86223",
+        "dispatched_at": "2026-07-12T03:49:31Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_03",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546e-169f-7640-84d0-610ca8036b61\\exec-665b7f3d-eed5-4297-8f4d-539ab940a9ee.png",
+        "selected_source_sha256": "19bcb73e1ea52dd42be63b5d2db7faa715a6fad319b1ef858bb82008edc0ca90",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "19bcb73e1ea52dd42be63b5d2db7faa715a6fad319b1ef858bb82008edc0ca90",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Figure 2主体清晰，三类压力与题型标注完整。",
+        "recorded_at": "2026-07-12T03:52:55Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_07",
+      "number": 7,
+      "title": "GasVideo-1000 用 1,013 个低歧义样本隔离对话诱导效应",
+      "job": "prompts/slide_07.json",
+      "out": "origin_image/slide_07.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_3.png",
+          "role": "strict input asset; category distribution",
+          "fidelity": "preserve category names, percentages and colors exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "实验覆盖 7B 开源模型、235B 模型与闭源前沿模型",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_09",
+      "number": 9,
+      "title": "标准 benchmark 上所有模型都出现显著性能坍塌",
+      "job": "prompts/slide_09.json",
+      "out": "origin_image/slide_09.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\table_1.png",
+          "role": "strict input asset; main quantitative evidence",
+          "fidelity": "preserve all benchmark names, model names and values exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_10",
+      "number": 10,
+      "title": "GasVideo-1000 暴露更严重的信念翻转",
+      "job": "prompts/slide_10.json",
+      "out": "origin_image/slide_10.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\table_2_gasvideo1000.png",
+          "role": "strict input asset",
+          "fidelity": "preserve table exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "accepted",
+      "dispatch": null,
+      "result": {
+        "final_image": "origin_image/slide_10.png",
+        "accepted_sample": true
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_11",
+      "number": 11,
+      "title": "Prompt Hardening 对 Gemini 有效，却无法普遍稳定视觉信念",
+      "job": "prompts/slide_11.json",
+      "out": "origin_image/slide_11.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_4.png",
+          "role": "strict input asset; prompt hardening comparison",
+          "fidelity": "preserve bars, labels, colors and values exactly"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_5.png",
+          "role": "strict input asset; pressure type comparison",
+          "fidelity": "preserve bars, labels, colors and values exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_12",
+      "number": 12,
+      "title": "答案翻转只是表象，模型会主动编造“可讲通”的时空证据",
+      "job": "prompts/slide_12.json",
+      "out": "origin_image/slide_12.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_6.png",
+          "role": "strict input asset; qualitative case",
+          "fidelity": "preserve video frames and before/after responses exactly"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_7.png",
+          "role": "strict input asset; qualitative cases",
+          "fidelity": "preserve video frames and before/after responses exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_13",
+      "number": 13,
+      "title": "问题来自显式否定与任务结构，而不是随机采样",
+      "job": "prompts/slide_13.json",
+      "out": "origin_image/slide_13.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\table_5.png",
+          "role": "strict input asset; control prompts",
+          "fidelity": "preserve values and labels exactly"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\table_6_7.png",
+          "role": "strict input asset; greedy decoding and task structure",
+          "fidelity": "preserve values and labels exactly; crop to Table 6 and relevant Table 7 rows as needed"
+        },
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\assets\\figures\\figure_9.png",
+          "role": "strict input asset; residual failure case",
+          "fidelity": "preserve example responses, video frames and labels exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_14",
+      "number": 14,
+      "title": "结论：Vid-LLM 缺少的是可持续、可核验的视觉信念",
+      "job": "prompts/slide_14.json",
+      "out": "origin_image/slide_14.png",
+      "input_images": [
+        {
+          "path": "D:\\desktop\\科研\\Spatiotemporal Sycophancy\\Spatiotemporal_Sycophancy_学术汇报改版\\origin_image\\slide_10.png",
+          "role": "approved sample slide style reference; match palette, typography mood, header system, logo position and density only",
+          "fidelity": "style-only reference; do not copy its exact layout"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-07-12T03:52:55Z"
+}

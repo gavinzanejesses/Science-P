@@ -1,0 +1,36 @@
+{
+  "status": "slides_recorded",
+  "history": [
+    {
+      "from": "created",
+      "to": "jobs_prepared",
+      "at": "2026-07-12T03:45:15Z",
+      "note": "prepared slide prompt jobs"
+    },
+    {
+      "from": "jobs_prepared",
+      "to": "blocked",
+      "at": "2026-07-12T03:55:00Z",
+      "note": "slide_05: built-in image tool usage limit reached; service says retry after 4:26 PM; backend switching forbidden after sample approval"
+    },
+    {
+      "from": "blocked",
+      "to": "jobs_prepared",
+      "at": "2026-07-12T08:44:11Z",
+      "note": "prepared slide prompt jobs"
+    },
+    {
+      "from": "jobs_prepared",
+      "to": "slides_dispatched",
+      "at": "2026-07-12T09:03:51Z",
+      "note": "all slide jobs dispatched"
+    },
+    {
+      "from": "slides_dispatched",
+      "to": "slides_recorded",
+      "at": "2026-07-12T09:06:43Z",
+      "note": "all slide images recorded"
+    }
+  ],
+  "updated_at": "2026-07-12T09:06:43Z"
+}

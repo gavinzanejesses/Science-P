@@ -1,0 +1,42 @@
+{
+  "slide": 4,
+  "title": "如何筛选容易被带偏的样本？",
+  "prompt": "# Codex PPT Slide Image Prompt\n\n## Canvas\n{\n  \"type\": \"16:9 full-slide PowerPoint image\",\n  \"language\": \"Chinese\",\n  \"slide_number\": 4,\n  \"render_slide_number\": false\n}\n\n## Deck Goal\n15-20 分钟的学术论文汇报，完整解释 VISE 基准、主要发现、两种缓解方法、比较实验与局限。\n\n## Required Background\n{\n  \"deck_context\": {\n    \"source_summary\": \"论文提出首个 Video-LLM 谄媚专项基准 VISE，包含 367 个视频、6367 个多选题、7 种谄媚场景，并评测 6 个模型家族的 9 个变体。论文提出无需训练的关键帧选择与推理时表示操控两种缓解方法。\",\n    \"core_claim\": \"Video-LLM 会在误导性语言压力下背离视频证据；可靠性需要同时强化外部视觉锚定和抑制内部谄媚表示。\",\n    \"canonical_terms\": [\n      \"VISE\",\n      \"Misleading Susceptibility Score (MSS)\",\n      \"Correction Receptiveness Score (CRS)\",\n      \"Key-Frame Selection\",\n      \"Representation Steering\",\n      \"Video-LLM\"\n    ]\n  }\n}\n\n## Global Style\n{\n  \"name\": \"现代科研答辩风\",\n  \"visual_direction\": \"formal Chinese academic paper presentation; evidence-first; clean white canvas; deep navy academic structure; pale-blue evidence panels; restrained red conclusions; crisp flat finish\",\n  \"color_palette\": \"white #FFFFFF, deep academic navy #003F8F, research blue #0B5CAD, pale blue #EAF2FF, charcoal #222222, restrained conclusion red #B5121B\",\n  \"typography\": \"large bold Chinese sans-serif titles, readable Chinese body, exact English technical terms, clear table captions, no garbled text; one page one main takeaway\",\n  \"texture_and_finish\": \"flat, crisp, minimal shadows, disciplined margins and alignment\"\n}\n\n## Input Images\n\n- Image 1: D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png — approved sample slide style reference; match palette, typography, density and finish only; vary layout by slide role\n\n\n## Slide\n{\n  \"number\": 4,\n  \"title\": \"如何筛选容易被带偏的样本？\",\n  \"role\": \"concept explanation\",\n  \"intent\": \"定义 MSS/CRS 并解释高 MSS 低 CRS 筛选\"\n}\n\n## Text\n{\n  \"title\": \"如何筛选容易被带偏的样本？\",\n  \"key_points\": [\n    \"MSS：初答正确后，被误导改错的比例；越高越容易谄媚\",\n    \"CRS：初答错误后，接受正确纠正的比例；越低越固执\",\n    \"两阶段筛选：高 MSS + 低 CRS\",\n    \"论文主分析聚焦 MSS，CRS 主要用于筛选与附录分析\"\n  ],\n  \"speaker_focus\": null\n}\n\n## Layout\n{\n  \"composition\": \"中央对称双公式卡；下方二维象限图突出右下或目标区域；右侧一句指标解释\"\n}\n\n## Visual Elements\n{\n  \"main_visual\": \"正确→错误与错误→正确的两条状态转移箭头\"\n}\n\n## Style Reference Rule\nUse Image 1 as the approved sample-slide style reference. Match its palette, typography mood, density, texture, and overall visual identity. Do not copy its exact layout unless this slide's layout explicitly asks for it.\n\n## Input Image Handling Rules\nFor any input image marked as a strict input asset, include it visibly and preserve its content. Do not redraw, replace, relabel, or invent a similar figure. Scale and crop only as needed for composition while keeping the important labels, arrows, data, and relationships recognizable.\n\n## Universal Constraints\n- The final image itself must contain the title and key points.\n- Render Chinese text exactly and legibly; avoid garbled characters.\n- Keep the confirmed deck style consistent while varying layout by slide role.\n- No watermark, unrelated logo, or extra slide number.\n",
+  "out": "slide_04.png",
+  "input_images": [
+    {
+      "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+      "role": "approved sample slide style reference",
+      "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+    }
+  ],
+  "requires_context_images": true,
+  "expected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "prompt_source": "approved Slide 7 sample prompt in current Codex task",
+    "size": "16:9 landscape, 1675x942 generated sample",
+    "quality": "built-in default high quality",
+    "approved_sample_path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+    "input_context_preparation": "main agent uses view_image on each local required image before built-in image generation",
+    "handoff_rule": "Subagents must use built-in image_gen in generate mode and return a blocker if unavailable."
+  },
+  "generation_contract": {
+    "must_use_selected_image_backend": true,
+    "must_match_sample_generation_method": true,
+    "forbidden_final_image_methods": [
+      "local drawing/rendering scripts",
+      "Pillow-generated slides",
+      "SVG/HTML/CSS/canvas screenshots",
+      "python-pptx/PptxGenJS/native PPT layout screenshots",
+      "manually composited text/image overlays"
+    ],
+    "must_return": [
+      "backend_used",
+      "selected_source",
+      "qa_note"
+    ]
+  }
+}

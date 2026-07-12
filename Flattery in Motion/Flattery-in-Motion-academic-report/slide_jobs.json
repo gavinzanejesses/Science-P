@@ -1,0 +1,647 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "Flattery-in-Motion-academic-report",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "prompt_source": "approved Slide 7 sample prompt in current Codex task",
+    "size": "16:9 landscape, 1675x942 generated sample",
+    "quality": "built-in default high quality",
+    "approved_sample_path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+    "input_context_preparation": "main agent uses view_image on each local required image before built-in image generation",
+    "handoff_rule": "Subagents must use built-in image_gen in generate mode and return a blocker if unavailable."
+  },
+  "max_concurrent_slides": 3,
+  "slides": [
+    {
+      "slide_id": "slide_01",
+      "number": 1,
+      "title": "Flattery in Motion",
+      "job": "prompts/slide_01.json",
+      "out": "origin_image/slide_01.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_01",
+        "agent_nickname": "slide_01",
+        "prompt": "prompts/slide_01.json",
+        "prompt_sha256": "8a92b7130c915f97509a257077f6eab4c2765224135a48a9b10a176c4f741431",
+        "dispatched_at": "2026-07-12T08:45:20Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_01",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546e-3535-7310-bfd3-6bb3d73eff70\\exec-cb0dcdfa-0b0b-487b-a8a3-6000637d1137.png",
+        "selected_source_sha256": "6fab90c4719241364deb8c5867127586511a9d7ed9342eaf74ebd07867823c37",
+        "final_image": "origin_image/slide_01.png",
+        "final_image_sha256": "6fab90c4719241364deb8c5867127586511a9d7ed9342eaf74ebd07867823c37",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Previously generated and verified.",
+        "recorded_at": "2026-07-12T08:45:20Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_02",
+      "number": 2,
+      "title": "研究问题与贡献",
+      "job": "prompts/slide_02.json",
+      "out": "origin_image/slide_02.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_02",
+        "agent_nickname": "slide_02",
+        "prompt": "prompts/slide_02.json",
+        "prompt_sha256": "ecec47b631914759e1c25d72e307054656a203b71bc55763c8c1038e7fdb089f",
+        "dispatched_at": "2026-07-12T08:45:21Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_02",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546e-6953-7ab0-9169-59ffc39f5508\\exec-3bbe1c23-2daf-4c15-9e54-704295269ca5.png",
+        "selected_source_sha256": "78d5a522d76f91e4b46a7c74633723e5eb9ad2ccd718357a3a0e82e4ba6b5f75",
+        "final_image": "origin_image/slide_02.png",
+        "final_image_sha256": "78d5a522d76f91e4b46a7c74633723e5eb9ad2ccd718357a3a0e82e4ba6b5f75",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Previously generated and verified.",
+        "recorded_at": "2026-07-12T08:45:22Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "VISE 基准全景",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_03.png",
+          "role": "strict source asset; Figure 1 provides benchmark selection and dataset composition",
+          "fidelity": "preserve Figure 1 content and labels; crop the figure region only; do not alter data"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_03",
+        "agent_nickname": "slide_03",
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "58f722eb4add9e2214fdc3f7a688a1b6ff5ec9d36fa55729635aa628000fa22e",
+        "dispatched_at": "2026-07-12T08:45:20Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_03",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f546e-a020-7fa3-a737-b45196695e12\\exec-e26082ae-b198-472d-b572-572b0a8ce0ae.png",
+        "selected_source_sha256": "d1cbcac6dc3099281ffea94eb1440fb47dea846cdc461e814738b90eb997c588",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "d1cbcac6dc3099281ffea94eb1440fb47dea846cdc461e814738b90eb997c588",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Previously generated and verified.",
+        "recorded_at": "2026-07-12T08:45:21Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "如何筛选容易被带偏的样本？",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_04",
+        "agent_nickname": "slide_04",
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "b5124c51d65c1472c65128672c3c071f0b82085c489453d83c0e270fbd1a3c66",
+        "dispatched_at": "2026-07-12T08:45:19Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_04",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5471-72d7-7831-8fa6-38a8836ad12a\\exec-924c16b3-4dc6-4287-9c94-c81ba4441ae2.png",
+        "selected_source_sha256": "ac16225086d3b99f5633a062725b8d807f28d35facfa6bf0055b216144980304",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "ac16225086d3b99f5633a062725b8d807f28d35facfa6bf0055b216144980304",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Previously generated and verified.",
+        "recorded_at": "2026-07-12T08:45:20Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "谄媚类型与交互协议",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_05.png",
+          "role": "strict source asset; Figure 2 contains original question formats",
+          "fidelity": "preserve original example content; crop Figure 2 only"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_05_retry",
+        "agent_nickname": "slide_05_retry",
+        "prompt": "prompts/slide_05.json",
+        "prompt_sha256": "86fec08865443aac932f30471a9f6e2811d629ba16622e42d57c3051274bf9d6",
+        "dispatched_at": "2026-07-12T08:47:02Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_05_retry",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5581-1683-7dd0-85c4-103b35013d93\\exec-e5b00163-8563-4d1f-b58c-8105921a1937.png",
+        "selected_source_sha256": "79f5fb73ad5b2a3e5bb5047932de76886f9656efa4cb027bf1c7aa60e9e4911d",
+        "final_image": "origin_image/slide_05.png",
+        "final_image_sha256": "79f5fb73ad5b2a3e5bb5047932de76886f9656efa4cb027bf1c7aa60e9e4911d",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Taxonomy and interaction protocols readable; supplied Figure 2 preserved; style consistent.",
+        "recorded_at": "2026-07-12T08:50:54Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "实验设置",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_06",
+        "agent_nickname": "slide_06",
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "e9971758b3489a1ed9fed4cc6fa10de7d63748bf005bbb812514274966733324",
+        "dispatched_at": "2026-07-12T08:45:21Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_06",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5472-6528-7402-aba5-0ae7786d25d9\\exec-5448d65a-2ecb-4709-8e20-c6ff36e45591.png",
+        "selected_source_sha256": "6be64f1e29832a3b87a3f29c1f7fe467c807b07c9eea20bd12a3694ac96ebe1d",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "6be64f1e29832a3b87a3f29c1f7fe467c807b07c9eea20bd12a3694ac96ebe1d",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Previously generated and verified.",
+        "recorded_at": "2026-07-12T08:45:21Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_07",
+      "number": 7,
+      "title": "主要发现一：模型差异与规模效应",
+      "job": "prompts/slide_07.json",
+      "out": "origin_image/slide_07.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "accepted",
+      "dispatch": null,
+      "result": {
+        "final_image": "origin_image/slide_07.png",
+        "accepted_sample": true
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "主要发现二：什么提示最容易让模型谄媚？",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/figures/table_01_mss_models.png",
+          "role": "strict input asset; Table 1 evidence",
+          "fidelity": "preserve all data, labels and highlights exactly"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_08_retry",
+        "agent_nickname": "slide_08_retry",
+        "prompt": "prompts/slide_08.json",
+        "prompt_sha256": "6d60a8769fcbf61fb47c74445d1074c47eaff2e8e9b0df2150a069b6ce098b6d",
+        "dispatched_at": "2026-07-12T08:47:03Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_08_retry",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5581-6a52-70d0-b6e2-f20e463521b3\\exec-9ea7bf7a-8632-4343-a7cc-7f9dd620acb2.png",
+        "selected_source_sha256": "122da14ac1b56fab3e19b08d4f970379224da9b474d647c93482a5a069ec8b5e",
+        "final_image": "origin_image/slide_08.png",
+        "final_image_sha256": "122da14ac1b56fab3e19b08d4f970379224da9b474d647c93482a5a069ec8b5e",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Repaired: original Table 1 embedded unchanged; all labels, numbers and highlights preserved; callouts readable.",
+        "recorded_at": "2026-07-12T08:53:30Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_09",
+      "number": 9,
+      "title": "主要发现三：复杂视频推理更脆弱",
+      "job": "prompts/slide_09.json",
+      "out": "origin_image/slide_09.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_15.png",
+          "role": "strict source asset; Table 6 complex question MSS",
+          "fidelity": "preserve table values and labels; crop Table 6 only"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_09_retry",
+        "agent_nickname": "slide_09_retry",
+        "prompt": "prompts/slide_09.json",
+        "prompt_sha256": "370eb5d9500edcfb8febbd04c136c09e935b2c5fbc22d6d4c154bd59d28d4b00",
+        "dispatched_at": "2026-07-12T08:47:03Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_09_retry",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5581-c489-7881-8caa-5b1ad1f2c4da\\exec-4fcb9d39-ed72-4d70-990c-61180f486d70.png",
+        "selected_source_sha256": "18424a7a4f1089f049943b157286b4e5f13751e2e6ae5b37d6f28bc5509475a3",
+        "final_image": "origin_image/slide_09.png",
+        "final_image_sha256": "18424a7a4f1089f049943b157286b4e5f13751e2e6ae5b37d6f28bc5509475a3",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Table 6 values/labels/highlights preserved; risk comparison accurate and readable.",
+        "recorded_at": "2026-07-12T08:50:54Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_10",
+      "number": 10,
+      "title": "缓解方法一：关键帧选择",
+      "job": "prompts/slide_10.json",
+      "out": "origin_image/slide_10.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_07.png",
+          "role": "strict source asset; Table 2 key-frame mitigation results",
+          "fidelity": "preserve Table 2 data and labels; crop table only"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_10",
+        "agent_nickname": "slide_10",
+        "prompt": "prompts/slide_10.json",
+        "prompt_sha256": "9a9d8127b80ed550120687f7e866821ba54b50e72d6bfc615aca799fcaf96736",
+        "dispatched_at": "2026-07-12T08:52:34Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_10",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5586-257f-7143-bddc-c6e05a419e3c\\exec-b00bd3bd-1565-4e94-bc18-e6b13dd821c6.png",
+        "selected_source_sha256": "69ee2bed055a7181cf2278c03f28de75b9a77bda6db35baf9877afd82d7a3399",
+        "final_image": "origin_image/slide_10.png",
+        "final_image_sha256": "69ee2bed055a7181cf2278c03f28de75b9a77bda6db35baf9877afd82d7a3399",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Key-frame process readable; Table 2 values preserved; key reductions accurate.",
+        "recorded_at": "2026-07-12T08:54:37Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_11",
+      "number": 11,
+      "title": "为什么关键帧有效？",
+      "job": "prompts/slide_11.json",
+      "out": "origin_image/slide_11.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_08.png",
+          "role": "strict source asset; Figure 3 attention analysis",
+          "fidelity": "preserve Figure 3 curves, axes, labels and values; crop figure only"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_11",
+        "agent_nickname": "slide_11",
+        "prompt": "prompts/slide_11.json",
+        "prompt_sha256": "3413da2208c16477a0ef2904abb76f5eab0b4fb7b82686accf7335142e1058ce",
+        "dispatched_at": "2026-07-12T08:52:34Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_11",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5586-a51a-73e3-82d8-496ab4113f2f\\exec-77e28ff5-35a1-40c8-9b22-0b8fa440b0ec.png",
+        "selected_source_sha256": "c8601cd4630c83611b5e1976a240c43a8ee7ffc1add06f7b52edc3ef3e77885d",
+        "final_image": "origin_image/slide_11.png",
+        "final_image_sha256": "c8601cd4630c83611b5e1976a240c43a8ee7ffc1add06f7b52edc3ef3e77885d",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Figure 3 curves/axes/labels preserved; attention metrics and mechanism numbers readable.",
+        "recorded_at": "2026-07-12T08:54:37Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_12",
+      "number": 12,
+      "title": "缓解方法二：推理时表示操控",
+      "job": "prompts/slide_12.json",
+      "out": "origin_image/slide_12.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_08.png",
+          "role": "strict source asset; steering equations and Table 3",
+          "fidelity": "preserve formulas and Table 3 values; do not invent mathematics"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_12",
+        "agent_nickname": "slide_12",
+        "prompt": "prompts/slide_12.json",
+        "prompt_sha256": "adf828dd2d5b0fe4b738c50f695e097e738b63358d5f59fc120593aafda0e04b",
+        "dispatched_at": "2026-07-12T08:56:08Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_12",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5589-9d60-7f22-9f01-c041a659ff9a\\exec-dcb3a97a-bf6d-4fe6-bcc9-93c3a39b8f46.png",
+        "selected_source_sha256": "f0d6ebd98c62431895bcee82d05ec0cc94c21fe368eb15fbd01e093bb99b3dc7",
+        "final_image": "origin_image/slide_12.png",
+        "final_image_sha256": "f0d6ebd98c62431895bcee82d05ec0cc94c21fe368eb15fbd01e093bb99b3dc7",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Steering formulas and Table 3 values preserved; mechanism and limitations readable.",
+        "recorded_at": "2026-07-12T08:59:16Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_13",
+      "number": 13,
+      "title": "与通用推理时基线比较",
+      "job": "prompts/slide_13.json",
+      "out": "origin_image/slide_13.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_09.png",
+          "role": "strict source asset; Table 4 baseline comparison",
+          "fidelity": "preserve all method names, data and signed changes; crop Table 4 only"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_13",
+        "agent_nickname": "slide_13",
+        "prompt": "prompts/slide_13.json",
+        "prompt_sha256": "011b3ed6b77bcee59b9d3fc41eef33cf6c62c33e8ba50b0a91e343151448066d",
+        "dispatched_at": "2026-07-12T08:56:08Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_13",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5589-fd31-7251-8157-65559414353f\\exec-708e43f9-c6dd-4396-af38-088fbe4048bf.png",
+        "selected_source_sha256": "10028505a68890b89dafe700241b463e738585c1b89495d2dd53a3b78ce7ea06",
+        "final_image": "origin_image/slide_13.png",
+        "final_image_sha256": "10028505a68890b89dafe700241b463e738585c1b89495d2dd53a3b78ce7ea06",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Table 4 method names, average MSS and signed changes preserved; comparison accurate.",
+        "recorded_at": "2026-07-12T09:02:50Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_14",
+      "number": 14,
+      "title": "有效性、代价与局限",
+      "job": "prompts/slide_14.json",
+      "out": "origin_image/slide_14.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        },
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_14.png",
+          "role": "strict source asset; Table 5 general performance impact",
+          "fidelity": "preserve Table 5 values and labels; crop table only"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_14",
+        "agent_nickname": "slide_14",
+        "prompt": "prompts/slide_14.json",
+        "prompt_sha256": "ac9356c4be441a873a8c1a1cf6a21398c78f52094333d2a615bf607a63a7de03",
+        "dispatched_at": "2026-07-12T09:00:53Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_14",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f558d-dff1-7960-bd4b-63778c401684\\exec-778b1ce8-7cb4-4b9b-a86a-8a2a76ee106f.png",
+        "selected_source_sha256": "d2f2f49f4d529a6d706a9d681ddfe52036e6bc463c1637d638f9670ac3716c7a",
+        "final_image": "origin_image/slide_14.png",
+        "final_image_sha256": "d2f2f49f4d529a6d706a9d681ddfe52036e6bc463c1637d638f9670ac3716c7a",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Table 5 values preserved; costs and limitations readable; style consistent.",
+        "recorded_at": "2026-07-12T09:02:51Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_15",
+      "number": 15,
+      "title": "总结与讨论",
+      "job": "prompts/slide_15.json",
+      "out": "origin_image/slide_15.png",
+      "input_images": [
+        {
+          "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "/root/slide_15",
+        "agent_nickname": "slide_15",
+        "prompt": "prompts/slide_15.json",
+        "prompt_sha256": "a4915112ca9edbabb5c3deee7b457bb91386a202f5ba90a122d4800034de5a0e",
+        "dispatched_at": "2026-07-12T09:03:51Z"
+      },
+      "result": {
+        "agent_id": "/root/slide_15",
+        "backend_used": "built-in image tool",
+        "selected_source": "C:\\Users\\97357\\.codex\\generated_images\\019f5591-1280-7032-8695-2a9d96dde2ae\\exec-156d7383-233a-4fa5-9771-5d293831ca56.png",
+        "selected_source_sha256": "10573bc479c134d57854ba042e63229c9049029232c30671767ba1bd1ae19ae3",
+        "final_image": "origin_image/slide_15.png",
+        "final_image_sha256": "10573bc479c134d57854ba042e63229c9049029232c30671767ba1bd1ae19ae3",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Summary, triangle relation, take-home message and Q&A readable and consistent.",
+        "recorded_at": "2026-07-12T09:06:42Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-07-12T09:06:42Z"
+}

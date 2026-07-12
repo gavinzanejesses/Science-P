@@ -1,0 +1,12 @@
+{
+  "status": "jobs_prepared",
+  "history": [
+    {
+      "from": "created",
+      "to": "jobs_prepared",
+      "at": "2026-07-12T03:44:34Z",
+      "note": "prepared slide prompt jobs"
+    }
+  ],
+  "updated_at": "2026-07-12T03:44:34Z"
+}

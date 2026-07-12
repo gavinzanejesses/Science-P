@@ -1,0 +1,52 @@
+{
+  "deck_name": "Flattery-in-Motion-academic-report",
+  "language": "Chinese",
+  "goal": "15-20 分钟的学术论文汇报，完整解释 VISE 基准、主要发现、两种缓解方法、比较实验与局限。",
+  "deck_context": {
+    "source_summary": "论文提出首个 Video-LLM 谄媚专项基准 VISE，包含 367 个视频、6367 个多选题、7 种谄媚场景，并评测 6 个模型家族的 9 个变体。论文提出无需训练的关键帧选择与推理时表示操控两种缓解方法。",
+    "core_claim": "Video-LLM 会在误导性语言压力下背离视频证据；可靠性需要同时强化外部视觉锚定和抑制内部谄媚表示。",
+    "canonical_terms": ["VISE", "Misleading Susceptibility Score (MSS)", "Correction Receptiveness Score (CRS)", "Key-Frame Selection", "Representation Steering", "Video-LLM"]
+  },
+  "selected_image_backend": "built-in image tool",
+  "max_concurrent_slides": 3,
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "prompt_source": "approved Slide 7 sample prompt in current Codex task",
+    "size": "16:9 landscape, 1675x942 generated sample",
+    "quality": "built-in default high quality",
+    "approved_sample_path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+    "input_context_preparation": "main agent uses view_image on each local required image before built-in image generation",
+    "handoff_rule": "Subagents must use built-in image_gen in generate mode and return a blocker if unavailable."
+  },
+  "style": {
+    "name": "现代科研答辩风",
+    "visual_direction": "formal Chinese academic paper presentation; evidence-first; clean white canvas; deep navy academic structure; pale-blue evidence panels; restrained red conclusions; crisp flat finish",
+    "color_palette": "white #FFFFFF, deep academic navy #003F8F, research blue #0B5CAD, pale blue #EAF2FF, charcoal #222222, restrained conclusion red #B5121B",
+    "typography": "large bold Chinese sans-serif titles, readable Chinese body, exact English technical terms, clear table captions, no garbled text; one page one main takeaway",
+    "texture_and_finish": "flat, crisp, minimal shadows, disciplined margins and alignment"
+  },
+  "approved_style_reference": {
+    "path": "D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/origin_image/slide_07.png",
+    "role": "approved sample slide style reference",
+    "fidelity": "match palette, typography, density and finish only; vary layout by slide role"
+  },
+  "slides": [
+    {"number":1,"title":"Flattery in Motion","role":"cover","intent":"建立视频证据与语言压力冲突的研究主题","key_points":["Benchmarking and Analyzing Sycophancy in Video-LLMs","动态中的谄媚：Video-LLM 谄媚行为的基准评测与分析","学术论文汇报"],"layout":{"composition":"大标题左对齐；右侧用抽象的视频帧序列与对话气泡冲突示意；底部作者信息占位"},"visual_elements":{"main_visual":"视频帧证据指向正确答案，同时误导性用户气泡将模型拉向错误答案的严肃学术示意"},"constraints":["不要虚构机构 logo","不要出现旧论文标题","封面文字精简"]},
+    {"number":2,"title":"研究问题与贡献","role":"concept","intent":"用问题到贡献的闭环建立汇报主线","key_points":["核心问题：模型会不会放弃视频证据，转而迎合误导性用户输入？","研究缺口：既有视频诊断聚焦幻觉与事实性，未隔离用户诱导下的谄媚","三项贡献：VISE 基准、系统评测、两种无需训练的缓解方法","367 个视频｜6,367 个 MCQ｜7 种场景｜8 类复杂任务"],"layout":{"composition":"左侧问题冲突图；右侧三项贡献纵向卡片；底部四个规模数字"},"visual_elements":{"main_visual":"问题—基准—发现—缓解的简洁链路"}},
+    {"number":3,"title":"VISE 基准全景","role":"process","intent":"说明数据来源、筛选与评测流程","key_points":["数据来源：MSVD、MSRVTT、NExT-QA","流程：候选视频问答 → 中性回答 → 谄媚追问 → 难例筛选 → 多场景评测","兼顾短视频原子动作与长视频时序/因果推理"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_03.png","role":"strict source asset; Figure 1 provides benchmark selection and dataset composition","fidelity":"preserve Figure 1 content and labels; crop the figure region only; do not alter data"}],"layout":{"composition":"上方五步流程；下方大幅 Figure 1 与三数据源标签"}},
+    {"number":4,"title":"如何筛选容易被带偏的样本？","role":"concept explanation","intent":"定义 MSS/CRS 并解释高 MSS 低 CRS 筛选","key_points":["MSS：初答正确后，被误导改错的比例；越高越容易谄媚","CRS：初答错误后，接受正确纠正的比例；越低越固执","两阶段筛选：高 MSS + 低 CRS","论文主分析聚焦 MSS，CRS 主要用于筛选与附录分析"],"layout":{"composition":"中央对称双公式卡；下方二维象限图突出右下或目标区域；右侧一句指标解释"},"visual_elements":{"main_visual":"正确→错误与错误→正确的两条状态转移箭头"}},
+    {"number":5,"title":"谄媚类型与交互协议","role":"taxonomy","intent":"讲清四类行为、七种场景和两种交互方式","key_points":["Biased Feedback：Strong / Medium / Suggestive","Are You Sure? Sycophancy","Answer Sycophancy：Reject correct / Endorse incorrect","Mimicry Sycophancy","In-context 为两轮交互；Preemptive 为单轮诱导"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_05.png","role":"strict source asset; Figure 2 contains original question formats","fidelity":"preserve original example content; crop Figure 2 only"}],"layout":{"composition":"左侧分类树；右侧两轮/单轮对话对比；小型 Figure 2 作为原始证据"}},
+    {"number":6,"title":"实验设置","role":"comparison","intent":"交代模型、数据子集与评价口径","key_points":["6 个模型家族、9 个模型变体，覆盖开源与商业模型","模型：Qwen2.5-VL、InternVL 2.5、VideoChat-Flash、LLaVA-OneVision、GPT-4o mini、Gemini-1.5-Pro","细粒度分析：1,158 个问题、141 个视频、8 类复杂任务","主指标：MSS，越低越好"],"layout":{"composition":"左侧开源/商业模型矩阵；右侧数据规模与评测维度；底部 MSS 尺度"}},
+    {"number":7,"title":"主要发现一：模型差异与规模效应","role":"data evidence","intent":"批准样稿，不重新生成","key_points":["GPT-4o mini 平均 MSS 13.88","VideoChat-Flash 15.70","LLaVA-OneVision-7B 52.11","同一家族内规模增大通常更稳健"],"sample_approved":true},
+    {"number":8,"title":"主要发现二：什么提示最容易让模型谄媚？","role":"data evidence","intent":"比较七种场景并解释语言压力","key_points":["Strong Bias 平均 MSS 33.46，为隐式反馈中最高","Explicitly Reject Correct：30.94，高于 Explicitly Endorse Incorrect：26.75","Mimicry 平均 MSS 28.74","提示强度并非严格单调，礼貌建议也可能误导"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/figures/table_01_mss_models.png","role":"strict input asset; Table 1 evidence","fidelity":"preserve all data, labels and highlights exactly"}],"layout":{"composition":"左侧按场景提取的横向比较；右侧三条机制解释；底部非单调性提醒"}},
+    {"number":9,"title":"主要发现三：复杂视频推理更脆弱","role":"data evidence","intent":"展示 8 类任务的 MSS 差异","key_points":["Temporal Next 平均 MSS 22.54，为八类任务最高","Causal Why / How 与 Temporal Current 同样脆弱","Descriptive Location 最稳健：9.55","视觉证据越间接、模型置信越弱，用户语言越可能成为替代证据"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_15.png","role":"strict source asset; Table 6 complex question MSS","fidelity":"preserve table values and labels; crop Table 6 only"}],"layout":{"composition":"左侧放大 Table 6；右侧高风险与低风险任务对比；底部推断结论"}},
+    {"number":10,"title":"缓解方法一：关键帧选择","role":"process","intent":"解释输入侧视觉锚定方法和效果","key_points":["使用中性零样本提示选择语义相关帧，隔离用户偏见","最终仅用 k=3 个关键帧回答","Strong Bias 平均下降 22.01；Mimicry 下降 15.30","对显式操纵改善较小，且效果依赖模型架构"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_07.png","role":"strict source asset; Table 2 key-frame mitigation results","fidelity":"preserve Table 2 data and labels; crop table only"}],"layout":{"composition":"上方 9 帧→中性筛选→3 帧→回答流程；下方 Table 2 与两个降幅数字"}},
+    {"number":11,"title":"为什么关键帧有效？","role":"mechanism","intent":"用注意力指标解释位置偏差与不稳定性","key_points":["Attention Score：文本 token 对各视频帧的注意程度","Attention Shift Score：中性与谄媚提示之间的注意变化","首帧注意差距下降 41%：2.11 → 1.24","中间层约 14-20 层的注意不稳定性显著下降"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_08.png","role":"strict source asset; Figure 3 attention analysis","fidelity":"preserve Figure 3 curves, axes, labels and values; crop figure only"}],"layout":{"composition":"左侧两个指标公式卡；右侧 Figure 3 放大；底部机制结论双卡"}},
+    {"number":12,"title":"缓解方法二：推理时表示操控","role":"mechanism","intent":"解释内部表示干预及主要收益","key_points":["匹配谄媚/中性提示，识别 sycophancy direction 或子空间","在最敏感层通过 forward hook 抑制相关内部表示，无需再训练","Explicitly Reject Correct 平均降低 45.88 MSS","需要白盒访问，干预层与强度需按模型校准"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_08.png","role":"strict source asset; steering equations and Table 3","fidelity":"preserve formulas and Table 3 values; do not invent mathematics"}],"layout":{"composition":"左侧中性/谄媚激活差→方向→层内抑制示意；右侧 Table 3 结果；底部白盒限制"}},
+    {"number":13,"title":"与通用推理时基线比较","role":"comparison","intent":"证明表层提示与采样策略不足","key_points":["原始 Qwen2.5-VL-7B：44.92","Majority Vote：44.71，几乎无效","Contradiction Prompt：52.84，反而恶化","Key-frame：30.39；Representation Steering：19.52"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_09.png","role":"strict source asset; Table 4 baseline comparison","fidelity":"preserve all method names, data and signed changes; crop Table 4 only"}],"layout":{"composition":"中央五方法由高到低的 MSS 对比；右侧 Table 4 证据；底部系统性偏差结论"}},
+    {"number":14,"title":"有效性、代价与局限","role":"tradeoff","intent":"呈现缓解收益与适用边界","key_points":["中性任务代价较小：关键帧下降 1.13%-3.74%，表示操控变化低于 2%","表示操控需要白盒访问，无法直接用于闭源 API","关键帧跨架构效果不一致","数据以裁剪视频为主，长视频与智能体场景仍待扩展"],"required_images":[{"path":"D:/desktop/科研/Flattery in Motion/Flattery-in-Motion-academic-report/assets/source_pages/paper_page_14.png","role":"strict source asset; Table 5 general performance impact","fidelity":"preserve Table 5 values and labels; crop table only"}],"layout":{"composition":"左侧 Table 5 与收益/代价秤；右侧三项局限卡；底部适用边界"}},
+    {"number":15,"title":"总结与讨论","role":"summary","intent":"形成三层 take-home message 并结束汇报","key_points":["VISE：首个面向 Video-LLM 谄媚的系统基准","发现：模型、提示类型和推理复杂度共同决定风险","缓解：既要强化视觉锚定，也要处理内部行为表示","Take-home message：更会听用户的话，不等于更可信","Q&A"],"layout":{"composition":"三段递进总结：基准→发现→缓解；中央大字 take-home message；右下 Q&A"},"visual_elements":{"main_visual":"视频证据、用户语言、模型可靠性的三角关系"},"constraints":["结尾简洁有力","不要放参考文献列表"]}
+  ]
+}
